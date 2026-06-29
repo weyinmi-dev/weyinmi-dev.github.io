@@ -31,7 +31,7 @@ export function Hero({
         const y = window.scrollY;
         parallaxRef.current?.style.setProperty(
           "--py",
-          `${Math.min(y * 0.08, 64)}px`
+          `${Math.min(y * 0.08, 64)}px`,
         );
       });
     };
@@ -74,8 +74,7 @@ export function Hero({
             style={{ transitionDelay: ".06s" }}
             className="reveal display-hero mb-[30px]"
           >
-            <span className="block">Building</span>
-            <span className="block">enterprise</span>
+            <span className="block">Building enterprise</span>
             <span className="block">software</span>
             <span className="serif-italic block text-white">that scales.</span>
           </h1>
@@ -85,7 +84,7 @@ export function Hero({
             style={{ transitionDelay: ".14s" }}
             className="reveal mb-9 flex flex-col gap-[6px]"
           >
-            <span className="text-[15px] font-medium tracking-[.02em] text-dim">
+            <span className="text-[45px] font-medium tracking-[.02em] text-dim">
               Weyinmi Madamedon
             </span>
             <span

@@ -9,7 +9,7 @@ import { Projects } from "./Projects";
 import { Architecture } from "./Architecture";
 import { Experience } from "./Experience";
 import { Expertise } from "./Expertise";
-import { Recognition } from "./Recognition";
+import AwardShowcase from "./AwardShowcase";
 import { Contact } from "./Contact";
 
 export default function Portfolio({
@@ -41,7 +41,7 @@ export default function Portfolio({
       <Architecture />
       <Experience />
       <Expertise />
-      <Recognition />
+      <AwardShowcase />
       <Contact />
     </div>
   );
