@@ -28,6 +28,9 @@ export const metadata: Metadata = {
   title: "Weyinmi Madamedon · Software Engineer & Architect",
   description:
     "Designing enterprise software, intelligent systems, and scalable cloud platforms that solve complex business problems.",
+  icons: {
+    icon: "/portfolio-favicon.png",
+  },
 };
 
 export default function RootLayout({
